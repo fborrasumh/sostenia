@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "SostenIA"
+type: software
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Caride Miana"
+    given-names: "Elena"
+    affiliation: "Dra. Caride Medicina Estética & Antiaging"
+    orcid: "https://orcid.org/0000-0002-7620-4857"
+doi: "10.5281/zenodo.24730940"
+version: "1.0.0"
+date-released: "2026-12-01"
+url: "https://fborrasumh.github.io/sostenia/"
+repository-code: "https://github.com/fborrasumh/sostenia"
+license: MIT
